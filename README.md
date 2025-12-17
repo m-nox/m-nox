@@ -1,4 +1,4 @@
-# 👋 Halo, Saya [Nama Anda]!
+# 👋 Halo, Saya Dewa Bagus Alif Rosyadi!
 ### Performance Marketing Specialist | AI & Digital Marketing Enthusiast
 
 <p align="left">
@@ -38,8 +38,8 @@ Saya adalah seorang **Performance Marketing Specialist** yang berfokus pada skal
 *Bagian ini menunjukkan sisi teknis saya dalam mengolah skrip atau otomatisasi.*
 
 <p align="center">
-  <img align="left" src="https://github-readme-stats.vercel.app/api?username=m-nox&show_icons=true&theme=radical" alt="Stats [Dewa Bagus Alif Rosyadi]" width="400" />
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[USER_GITHUB_ANDA]&layout=compact&theme=radical" alt="Top Langs" width="300" />
+  <img align="left" src="https://github-readme-stats.vercel.app/api?username=m-nox&show_icons=true&theme=radical" alt="Stats Dewa Bagus Alif Rosyadi" width="400" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=m-nox&layout=compact&theme=radical" alt="Top Langs" width="300" />
 </p>
 
 ---
